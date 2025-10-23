@@ -36,7 +36,7 @@ O portifólio deve conter as principais informações e as principais caracterí
 |Marcos|Previsão|
 |---|---|
 |Aprovação do projeto|23/10/2025
-|Finalização do backlog|10/11/2025
+|Finalização do backlog|23/11/2025
 |Criação da landing Page do portifólio|10/11/2025|
 |Aprovação do patrocinador| 14/11/2025|
 |Publicação do portifólio|17/11/2025|
