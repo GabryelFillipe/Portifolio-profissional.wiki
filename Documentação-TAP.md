@@ -53,3 +53,7 @@ O portifólio deve conter as principais informações e as principais caracterí
 |---|---|---|---|
 |Desenvolvedor Full-Stack Jr|1|R$23|R$184|
 
+**Reserva de emergencia**
+
+*30% = R$52*
+
