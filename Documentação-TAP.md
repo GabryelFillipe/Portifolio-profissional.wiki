@@ -26,13 +26,10 @@ O portifólio deve conter as principais informações e as principais caracterí
 
 ## Premissas e restrições
 * O portifólio deve trazer informações formais e explicativas sobre o profissional.
-* 
+* Prazo: 8 Horas.
 
 ## Entregáveis
 * Landing page do projeto
-
-## Restrições
-* Prazo: 8 Horas
 
 ## Marcos
 |Marcos|Previsão|
