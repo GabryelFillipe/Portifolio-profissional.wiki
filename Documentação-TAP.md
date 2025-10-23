@@ -19,7 +19,7 @@ O portifólio deve conter as principais informações e as principais caracterí
 
 |Nome do contribuidor|Ocupação|Nível de autoridade|Salario|
 |---|---|---|---|
-|Gabryel Fillipe|Desenvolvedor full-stack|junior|2880|
+|Gabryel Fillipe|Desenvolvedor full-stack|junior|R$:23/H|
 
 ## Patrocinador
  **Yuri Komuta** 
@@ -53,5 +53,5 @@ O portifólio deve conter as principais informações e as principais caracterí
 ## Fluxo de caixa do projeto
 |Cargo|Quantidade|Valor Hora|Custo|
 |---|---|---|---|
-|Desenvolvedor Full-stack Jr|1|R$:18|144|
+|Desenvolvedor Full-Stack Jr|1|R$:23|R$:184|
 
