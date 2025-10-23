@@ -29,7 +29,8 @@ O portifólio deve conter as principais informações e as principais caracterí
 * Prazo: 8 Horas.
 
 ## Entregáveis
-* Landing page do projeto
+* Landing page do projeto;
+* Wiki do projeto.
 
 ## Marcos
 |Marcos|Previsão|
